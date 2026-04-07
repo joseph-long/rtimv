@@ -200,7 +200,7 @@ install (TARGETS rtimv DESTINATION bin)
 
 find_package(Protobuf)
 #pkg_check_modules(GRPC REQUIRED IMPORTED_TARGET grpc)
-pkg_check_modules(GRPCPP REQUIRED IMPORTED_TARGET grpc++)
+pkg_check_modules(GRPCPP OPTIONAL IMPORTED_TARGET grpc++)
 
 ############################################
 # rtimvServer
